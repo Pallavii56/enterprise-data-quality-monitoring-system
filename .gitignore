@@ -1,4 +1,7 @@
 __pycache__/
 *.pyc
 .vscode/
-
+data/online_retail.csv
+~$*.xlsx
+~$*.xls
+.env
