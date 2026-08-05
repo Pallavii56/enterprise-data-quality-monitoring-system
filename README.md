@@ -227,33 +227,16 @@ Project Executed Successfully
 
 ## Dashboard
 
-> Add screenshot here
+![Dashboard](screenshots/dashboard.png)
 
-```
-screenshots/dashboard.png
-```
-
----
 
 ## AI Summary
 
-> Add screenshot here
-
-```
-screenshots/ai_summary.png
-```
-
----
+![AI Summary](screenshots/ai_summary.png)
 
 ## Quality Report
 
-> Add screenshot here
-
-```
-screenshots/quality_report.png
-```
-
----
+![Quality Report](screenshots/quality_report.png)
 
 # 💼 Business Use Cases
 
